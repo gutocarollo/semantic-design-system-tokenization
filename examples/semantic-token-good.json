@@ -1,0 +1,12 @@
+{
+  "color-button-warning-secondary-background-hover": {
+    "value": "{color.theme.$theme.button.warning.secondary.background.hover}",
+    "type": "color",
+    "owner": "button",
+    "description": "Fundo hover de uma ação secundária com intenção de alerta.",
+    "bindings": [
+      "background-color"
+    ],
+    "lifecycle": "public"
+  }
+}

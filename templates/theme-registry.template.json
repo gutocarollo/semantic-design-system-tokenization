@@ -1,0 +1,105 @@
+{
+  "$description": "Autoridade pública de owners, contratos e receitas.",
+  "$schemaVersion": "1.0.0",
+  "owners": {
+    "system": {
+      "description": "Decisões funcionais compartilhadas sem anatomia própria."
+    },
+    "button": {
+      "description": "Ação explícita iniciada pela pessoa usuária."
+    }
+  },
+  "contracts": {
+    "system": {
+      "color-system-focus-ring": {
+        "value": "{color.identity.ruby.600}",
+        "type": "color",
+        "owner": "system",
+        "description": "Anel de foco visível compartilhado por controles interativos.",
+        "bindings": [
+          "outline-color"
+        ],
+        "lifecycle": "public"
+      }
+    },
+    "component": {
+      "color-button-brand-primary-background-default": {
+        "value": "{color.theme.$theme.button.brand.primary.background.default}",
+        "type": "color",
+        "owner": "button",
+        "description": "Fundo do Button de maior hierarquia para a ação principal de marca.",
+        "bindings": [
+          "background-color"
+        ],
+        "lifecycle": "public"
+      },
+      "color-button-brand-primary-text-default": {
+        "value": "{color.theme.$theme.button.brand.primary.text.default}",
+        "type": "color",
+        "owner": "button",
+        "description": "Texto do Button primário de marca; não usar em banners ou links.",
+        "bindings": [
+          "color"
+        ],
+        "lifecycle": "public"
+      }
+    }
+  },
+  "recipes": {
+    "button": {
+      "requiredAxes": [
+        "type",
+        "tone",
+        "size",
+        "border",
+        "shape",
+        "width",
+        "content",
+        "elevation"
+      ],
+      "axes": {
+        "type": [
+          "primary",
+          "secondary",
+          "tertiary"
+        ],
+        "tone": [
+          "brand",
+          "neutral",
+          "danger",
+          "warning"
+        ],
+        "size": [
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl"
+        ],
+        "border": [
+          "none",
+          "subtle",
+          "strong"
+        ],
+        "shape": [
+          "compact",
+          "standard",
+          "soft",
+          "pill"
+        ],
+        "width": [
+          "fit",
+          "full"
+        ],
+        "content": [
+          "label",
+          "icon"
+        ],
+        "elevation": [
+          "flat",
+          "raised"
+        ]
+      }
+    }
+  }
+}

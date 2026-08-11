@@ -1,0 +1,19 @@
+<!-- Ruim: classe visual ativa, eixos omitidos e utilities conflitantes. -->
+<button class="ds-button px-8 py-1 text-xl rounded-full bg-red-600">
+  Salvar
+</button>
+
+<!-- Ruim: intenção e hierarquia colapsadas num único variant. -->
+<button data-ds-control="button" data-ds-variant="destructive">
+  Excluir
+</button>
+
+<!-- Ruim: tab classificada como Button para obter padding. -->
+<button role="tab" class="ds-button" data-ds-control="button">
+  Modelos
+</button>
+
+<!-- Ruim: IconButton sem nome acessível. -->
+<button class="ds-button" data-ds-content="icon">
+  <svg aria-hidden="true"></svg>
+</button>

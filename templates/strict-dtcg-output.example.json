@@ -1,0 +1,23 @@
+{
+  "$description": "Exemplo de artefato de intercâmbio gerado, não fonte humana.",
+  "color": {
+    "identity": {
+      "ruby": {
+        "600": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6392156863,
+              0.0745098039,
+              0.1058823529
+            ],
+            "alpha": 1,
+            "hex": "#A3131B"
+          },
+          "$description": "Representação DTCG gerada a partir de #A3131B."
+        }
+      }
+    }
+  }
+}

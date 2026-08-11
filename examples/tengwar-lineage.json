@@ -1,0 +1,105 @@
+{
+  "auditedHead": "22b3b64042c225322904486d96c280cb3ef36ec7",
+  "baseline": {
+    "sha": "2261cc9c08c66ac7853eef2e8281aaecb30ff26c",
+    "relationToHead": "ancestor",
+    "role": "Pai pré-infraestrutura usado como baseline."
+  },
+  "milestones": [
+    {
+      "sha": "a54c2a0",
+      "relationToHead": "ancestor",
+      "subject": "chore(tokens): setup design tokenization infrastructure"
+    },
+    {
+      "sha": "51f4033",
+      "relationToHead": "ancestor",
+      "subject": "chore: save working tree before token batch"
+    },
+    {
+      "sha": "2bf4112",
+      "relationToHead": "ancestor",
+      "subject": "chore: configure style-dictionary in tokens:build"
+    },
+    {
+      "sha": "48a215d",
+      "relationToHead": "ancestor",
+      "subject": "chore: add app/styles/generated/theme.css"
+    },
+    {
+      "sha": "b778703",
+      "relationToHead": "side-branch",
+      "subject": "Lote experimental; não tratar como etapa entregue."
+    },
+    {
+      "sha": "fbbb299",
+      "relationToHead": "side-branch",
+      "subject": "Lote experimental; não tratar como etapa entregue."
+    },
+    {
+      "sha": "900620b",
+      "relationToHead": "ancestor",
+      "subject": "feat(themes): 6 temas FAZ Capital com contraste verificado + controle segmentado"
+    },
+    {
+      "sha": "1003b3e",
+      "relationToHead": "ancestor",
+      "subject": "style(theme): checkpoint faz brand token migration"
+    },
+    {
+      "sha": "4e2bda9",
+      "relationToHead": "ancestor",
+      "subject": "feat(theme): centralize semantic color tokens"
+    },
+    {
+      "sha": "6f24ae9",
+      "relationToHead": "ancestor",
+      "subject": "feat: complete semantic design system tokenization"
+    },
+    {
+      "sha": "e2662da",
+      "relationToHead": "ancestor",
+      "subject": "feat(ds): define composable button axes"
+    },
+    {
+      "sha": "f771412",
+      "relationToHead": "ancestor",
+      "subject": "fix(ds): make button styling explicit"
+    },
+    {
+      "sha": "f933bad",
+      "relationToHead": "ancestor",
+      "subject": "feat(ds): resolve buttons per theme"
+    },
+    {
+      "sha": "41990ef",
+      "relationToHead": "ancestor",
+      "subject": "fix(ui): restore create button proportions"
+    },
+    {
+      "sha": "359cd01",
+      "relationToHead": "ancestor",
+      "subject": "refactor(ds): separate button hierarchy and tone"
+    },
+    {
+      "sha": "72f0b17",
+      "relationToHead": "ancestor",
+      "subject": "feat(ds): enforce semantic button recipes"
+    },
+    {
+      "sha": "60c27de",
+      "relationToHead": "ancestor",
+      "subject": "fix(ui): restore sidebar channel status slots"
+    },
+    {
+      "sha": "a22fed1",
+      "relationToHead": "ancestor",
+      "subject": "test(ui): harden final visual evidence"
+    },
+    {
+      "sha": "22b3b64",
+      "relationToHead": "ancestor",
+      "subject": "fix(ui): standardize posting slot controls"
+    }
+  ]
+}

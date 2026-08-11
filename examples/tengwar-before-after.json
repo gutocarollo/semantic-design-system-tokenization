@@ -1,0 +1,49 @@
+{
+  "auditAnchor": {
+    "baselineSha": "2261cc9c08c66ac7853eef2e8281aaecb30ff26c",
+    "currentSha": "22b3b64042c225322904486d96c280cb3ef36ec7"
+  },
+  "scope": [
+    "templates",
+    "apps",
+    "theme/static_src"
+  ],
+  "metrics": {
+    "rawColorOccurrences": {
+      "before": 1022,
+      "current": 179,
+      "delta": -843,
+      "reductionPercent": 82.5
+    },
+    "filesWithRawColors": {
+      "before": 91,
+      "current": 48,
+      "delta": -43,
+      "reductionPercent": 47.3
+    },
+    "paletteUtilityOccurrences": {
+      "before": 2680,
+      "current": 2252,
+      "delta": -428,
+      "reductionPercent": 16.0
+    },
+    "cssVariableReferences": {
+      "before": 1864,
+      "current": 2740,
+      "delta": 876,
+      "increasePercent": 47.0
+    },
+    "classifiedControls": {
+      "before": 0,
+      "current": 428,
+      "delta": 428
+    }
+  },
+  "currentRegistry": {
+    "contracts": 223,
+    "owners": 25,
+    "missingExplicitType": 37,
+    "missingDescription": 49
+  },
+  "interpretation": "A arquitetura melhorou substancialmente, mas utilities, compatibility e metadata incompleta impedem usar o checkout como template perfeito."
+}

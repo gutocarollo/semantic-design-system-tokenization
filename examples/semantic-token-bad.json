@@ -1,0 +1,18 @@
+{
+  "color-amber-hover": {
+    "value": "#D99A1B"
+  },
+  "semantic-red": {
+    "value": "{color.red.600}",
+    "description": "Vermelho sem owner, propriedade, estado ou limite de uso."
+  },
+  "color-button-hover": {
+    "value": "{color.banner.info.background}",
+    "type": "color",
+    "owner": "button",
+    "description": "Acoplamento incorreto ao owner banner.",
+    "bindings": [
+      "background-color"
+    ]
+  }
+}

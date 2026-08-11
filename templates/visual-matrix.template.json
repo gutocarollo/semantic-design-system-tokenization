@@ -1,0 +1,46 @@
+{
+  "$description": "Universo finito de prova visual.",
+  "source": {
+    "repository": "REPLACE_ME",
+    "sha": "REPLACE_ME",
+    "dirtyPaths": []
+  },
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "cases": [
+    {
+      "id": "button-primary-hover",
+      "route": "/example/",
+      "fixture": "authenticated-example",
+      "selector": "[data-testid='primary-action']",
+      "state": "hover",
+      "action": {
+        "type": "hover",
+        "target": "[data-testid='primary-action']"
+      },
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "viewports": [
+        "desktop",
+        "mobile"
+      ],
+      "required": true
+    }
+  ]
+}

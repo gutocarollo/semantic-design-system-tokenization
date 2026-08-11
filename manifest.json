@@ -1,0 +1,23 @@
+{
+  "name": "semantic-design-system-tokenization",
+  "version": "1.0.0",
+  "language": "pt-BR",
+  "sourceCaseStudy": {
+    "repository": "tengwar",
+    "baselineSha": "2261cc9c08c66ac7853eef2e8281aaecb30ff26c",
+    "auditedSha": "22b3b64042c225322904486d96c280cb3ef36ec7",
+    "auditDate": "2026-08-11"
+  },
+  "contents": {
+    "references": 22,
+    "templates": 8,
+    "examples": 7,
+    "scripts": 3
+  },
+  "claims": {
+    "copiesMethod": true,
+    "copiesCurrentDebtAsPattern": false,
+    "strictDtcgIsRequiredForHumanAuthoring": false,
+    "browserEvidenceRequiredForPixelClaims": true
+  }
+}

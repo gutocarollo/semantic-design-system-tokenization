@@ -1,0 +1,37 @@
+{
+  "$description": "Exceções nominais. Não use este arquivo para esconder dívida desconhecida.",
+  "ratchets": {
+    "compatibilityReferences": {
+      "maximum": 0,
+      "direction": "non-increasing",
+      "owner": "design-system"
+    },
+    "directPrimitiveReferences": {
+      "maximum": 0,
+      "direction": "non-increasing",
+      "owner": "design-system"
+    }
+  },
+  "exceptions": [
+    {
+      "glob": "templates/emails/**/*.html",
+      "category": "email-isolated-runtime",
+      "owner": "notifications",
+      "allows": [
+        "hex-color"
+      ],
+      "reason": "O cliente de email não carrega o CSS runtime.",
+      "removeWhen": "A pipeline de email passar a embutir os contratos gerados."
+    },
+    {
+      "glob": "static/vendor-logos/**/*.svg",
+      "category": "third-party-brand",
+      "owner": "logo",
+      "allows": [
+        "hex-color"
+      ],
+      "reason": "Pigmento oficial do provedor.",
+      "removeWhen": "Nunca, salvo mudança oficial da marca."
+    }
+  ]
+}

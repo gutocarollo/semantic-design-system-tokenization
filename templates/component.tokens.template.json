@@ -1,0 +1,93 @@
+{
+  "$description": "Decisões dimensionais de componente; ajuste valores após inventário.",
+  "dimension": {
+    "button": {
+      "sm": {
+        "minHeight": {
+          "$type": "dimension",
+          "$value": {
+            "value": 32,
+            "unit": "px"
+          },
+          "$description": "Altura mínima do Button sm."
+        },
+        "paddingInline": {
+          "$type": "dimension",
+          "$value": {
+            "value": 12,
+            "unit": "px"
+          },
+          "$description": "Padding horizontal do Button sm."
+        },
+        "gap": {
+          "$type": "dimension",
+          "$value": {
+            "value": 6,
+            "unit": "px"
+          },
+          "$description": "Espaço entre ícone e label no Button sm."
+        }
+      },
+      "md": {
+        "minHeight": {
+          "$type": "dimension",
+          "$value": {
+            "value": 40,
+            "unit": "px"
+          },
+          "$description": "Altura mínima do Button md."
+        },
+        "paddingInline": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          },
+          "$description": "Padding horizontal do Button md."
+        },
+        "gap": {
+          "$type": "dimension",
+          "$value": {
+            "value": 8,
+            "unit": "px"
+          },
+          "$description": "Espaço entre ícone e label no Button md."
+        }
+      }
+    }
+  },
+  "typography": {
+    "button": {
+      "sm": {
+        "fontSize": {
+          "$type": "dimension",
+          "$value": {
+            "value": 13,
+            "unit": "px"
+          },
+          "$description": "Tamanho de texto do Button sm."
+        },
+        "fontWeight": {
+          "$type": "number",
+          "$value": 600,
+          "$description": "Peso de texto do Button sm."
+        }
+      },
+      "md": {
+        "fontSize": {
+          "$type": "dimension",
+          "$value": {
+            "value": 14,
+            "unit": "px"
+          },
+          "$description": "Tamanho de texto do Button md."
+        },
+        "fontWeight": {
+          "$type": "number",
+          "$value": 600,
+          "$description": "Peso de texto do Button md."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$description": "Fonte humana compacta. Este perfil aceita HEX; gere DTCG estrito separadamente quando necessário.",
+  "$extensions": {
+    "org.example.authoringProfile": "semantic-theme-hex-v1"
+  },
+  "color": {
+    "identity": {
+      "ruby": {
+        "600": {
+          "$type": "color",
+          "$value": "#A3131B",
+          "$description": "Pigmento de identidade; não consumir diretamente na UI pública."
+        }
+      },
+      "ivory": {
+        "50": {
+          "$type": "color",
+          "$value": "#FFFDFC",
+          "$description": "Pigmento claro de identidade."
+        }
+      }
+    },
+    "theme": {
+      "light": {
+        "button": {
+          "brand": {
+            "primary": {
+              "background": {
+                "default": {
+                  "$type": "color",
+                  "$value": "{color.identity.ruby.600}",
+                  "$description": "Resolução do fundo do Button primário de marca no tema light."
+                }
+              }
+            }
+          }
+        }
+      },
+      "dark": {
+        "button": {
+          "brand": {
+            "primary": {
+              "background": {
+                "default": {
+                  "$type": "color",
+                  "$value": "{color.identity.ruby.600}",
+                  "$description": "Resolução do fundo do Button primário de marca no tema dark."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
